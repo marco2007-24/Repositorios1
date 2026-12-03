@@ -1,5 +1,6 @@
 // Ejercicio 11 Sueldo y horas extra
 import java.util.Scanner;
+
 public class Ejercicio_11_Sueldo_y_horas_extra {
     public static void main(String[] args) {
         
