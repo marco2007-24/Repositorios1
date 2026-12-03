@@ -1,5 +1,5 @@
 // Ejercicio 20 Promedio de N notas
-import java.util.Scanner;
+import java.util.Scanner; 
 public class Ejercicio_20_Promedio_de_N_notas {
     public static void main(String[] args) {
         
