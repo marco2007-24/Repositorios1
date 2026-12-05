@@ -1,0 +1,32 @@
+# Ejercicio 63 Clasificación de Rendimiento con Recuperación
+
+# Definir los datos utilizados
+nota = 0.0
+asistencia = 0.0
+recuperacion = ""
+clasificacion = ""
+
+# Leer los valores necesarios
+nota = float(input("Ingrese la nota final (0-10): "))
+asistencia = float(input("Ingrese la asistencia (%): "))
+recuperacion = input("¿Realizó recuperación? (S/N): ").upper()
+
+# Comprobar las condiciones de rendimiento
+if nota >= 9 and asistencia >= 90:
+    clasificacion = "Excelente"
+elif nota >= 7 and asistencia >= 80:
+    clasificacion = "Bueno"
+elif nota >= 6 and asistencia >= 70:
+    clasificacion = "Regular"
+elif recuperacion == "S" and nota >= 5:
+    clasificacion = "Aprobado con recuperación"
+else:
+    clasificacion = "Reprobado"
+
+# Presentar el resultado calculado
+print("Clasificación:", clasificacion)
+
+if clasificacion == "Reprobado":
+    print("Se recomienda reforzar los contenidos.")
+else:
+    print("¡Buen trabajo! Continúa así.")
