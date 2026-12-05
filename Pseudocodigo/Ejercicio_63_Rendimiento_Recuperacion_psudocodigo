@@ -1,1 +1,47 @@
+// Ejercicio 63 Clasificación de Rendimiento con Recuperación
+Algoritmo RendimientoRecuperacion()
+    Inicio
+        // Definir los datos utilizados
+        Definir nota, asistencia Como Real
+        Definir recuperacion, clasificacion Como Caracter
+
+        // Leer los valores necesarios
+        Escribir "Ingrese la nota final (0-10):"
+        Leer nota
+
+        Escribir "Ingrese la asistencia (%):"
+        Leer asistencia
+
+        Escribir "¿Realizó recuperación? (S/N):"
+        Leer recuperacion
+
+        // Comprobar las condiciones de rendimiento
+        Si nota >= 9 Y asistencia >= 90 Entonces
+            clasificacion <- "Excelente"
+        SiNo
+            Si nota >= 7 Y asistencia >= 80 Entonces
+                clasificacion <- "Bueno"
+            SiNo
+                Si nota >= 6 Y asistencia >= 70 Entonces
+                    clasificacion <- "Regular"
+                SiNo
+                    Si Mayusculas(recuperacion) = "S" Y nota >= 5 Entonces
+                        clasificacion <- "Aprobado con recuperación"
+                    SiNo
+                        clasificacion <- "Reprobado"
+                    FinSi
+                FinSi
+            FinSi
+        FinSi
+
+        // Presentar el resultado calculado
+        Escribir "Clasificación: ", clasificacion
+
+        Si clasificacion = "Reprobado" Entonces
+            Escribir "Se recomienda reforzar los contenidos."
+        SiNo
+            Escribir "¡Buen trabajo! Continúa así."
+        FinSi
+
+    Fin
 
