@@ -1,4 +1,4 @@
-# Problema 64: Procesamiento de Notas de un Grupo Centinela
+# Ejercicio 64: Procesamiento de Notas de un Grupo Centinela
 
 suma = 0.0
 total = 0
