@@ -3,7 +3,7 @@ Algoritmo NotaMayorMenor
   Inicio
           Definir notas Como Real
           Definir mayor, menor Como Real
-          Dimension notas[5]
+          notas[5]
       
           // Ingresar las notas de los 5 estudiantes
           Para i = 1 Hasta 5 Hacer
