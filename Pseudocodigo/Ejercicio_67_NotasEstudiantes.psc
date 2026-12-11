@@ -1,3 +1,4 @@
+//Ejercicio 67 Notas de Estudiantes
 Algoritmo NotasEstudiantes
   Inicio
     Definir notas Como Real
