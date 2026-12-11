@@ -1,33 +1,54 @@
 // Ejercicio 64 de Notas de un Grupo 
+import java.util.Scanner;
 
-// Variables
-suma = 0.0
-total = 0
-aprobados = 0
-recuperacion = 0
+public class RegistroNotas {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
 
-//Entrada con centinela
-nota = float(input("Ingrese nota (0-10, -1 para terminar): "))
+        double suma = 0.0;
+        int total = 0;
+        int aprobados = 0;
+        int recuperacion = 0;
 
-while nota != -1:
-    if 0 <= nota <= 10:
-        suma += nota
-        total += 1
+        // Entrada con centinela
+        System.out.print("Ingrese nota (0-10, -1 para terminar): ");
+        double nota = sc.nextDouble();
 
-        if nota >= 7:
-            aprobados += 1
-        elif nota >= 5:
-            recuperacion += 1
-    else:
-        print("Nota inválida, ignorada")
+        while (nota != -1) {
 
-    nota = float(input("Ingrese nota (0-10, -1 para terminar): "))
+            // Verificar si la nota es válida
+            if (nota >= 0 && nota <= 10) {
+                suma += nota;
+                total++;
 
-// Resultados
-if total > 0:
-    print(f"Promedio: {suma/total:.2f}")
-    print(f"Total estudiantes: {total}")
-    print(f"Aprobados: {aprobados}")
-    print(f"Necesitan recuperación: {recuperacion}")
-else:
-    print("No se ingresaron notas válidas")
+                // Clasificar las notas
+                if (nota >= 7) {
+                    aprobados++;
+                } else if (nota >= 5) {
+                    recuperacion++;
+                }
+
+            } else {
+                System.out.println("Nota inválida, ignorada");
+            }
+
+            // Solicitar la siguiente nota
+            System.out.print("Ingrese nota (0-10, -1 para terminar): ");
+            nota = sc.nextDouble();
+        }
+
+        // Mostrar resultados
+        if (total > 0) {
+            System.out.printf("Promedio: %.2f%n", suma / total);
+            System.out.println("Total estudiantes: " + total);
+            System.out.println("Aprobados: " + aprobados);
+            System.out.println("Necesitan recuperación: " + recuperacion);
+        } else {
+            System.out.println("No se ingresaron notas válidas");
+        }
+
+        sc.close();
+    }
+}
+
+
