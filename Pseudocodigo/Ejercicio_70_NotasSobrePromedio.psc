@@ -8,7 +8,7 @@ Algoritmo NotasSobrePromedio
           Escribir "Ingrese la cantidad de estudiantes"
           Leer n
       
-          Dimension notas[n]
+          notas[n]
           suma = 0
           contador = 0
       
