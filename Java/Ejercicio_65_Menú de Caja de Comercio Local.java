@@ -1,4 +1,4 @@
-// Ejercicio 65 Menú de Caja de Comercio Local (do-while)
+// Ejercicio 65 Menú de Caja de Comercio Local 
 
 import java.util.Scanner;
 
