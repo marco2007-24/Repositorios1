@@ -2,7 +2,7 @@
 Algoritmo NotasEstudiantes
   Inicio
         Definir notas Como Real
-        [6]
+        nota [6]
     
         // Ingresar las notas de los 6 estudiantes
         Para i = 1 Hasta 6 Hacer
