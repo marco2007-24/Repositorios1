@@ -8,7 +8,7 @@ Algoritmo PromedioPrecios
           Escribir "Ingrese la cantidad de productos"
           Leer n
       
-          Dimension precios[n]
+         precios[n]
           suma = 0
       
           // Ingresar precios y acumular el total
