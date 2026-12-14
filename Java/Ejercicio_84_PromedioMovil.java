@@ -1,7 +1,7 @@
 // Ejercicio 84  PromedioMovil
 import java.util.Scanner;
 
-public class Ejercicio13 {
+public class PromedioMovil {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
