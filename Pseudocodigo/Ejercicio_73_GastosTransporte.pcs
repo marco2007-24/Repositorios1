@@ -1,0 +1,58 @@
+// Ejercicio 73 GastosTransporte
+Algoritmo GastosTransporte
+  Inicio
+          // Declarar el arreglo y las variables.
+          Dimension gastos[7]
+          total <- 0
+      
+          // Ingresar y validar los gastos de los siete días.
+          Para i <- 1 Hasta 7 Hacer
+              Leer gastos[i]
+      
+              Mientras gastos[i] < 0 Hacer
+                  Leer gastos[i]
+              FinMientras
+      
+              // Acumular los gastos.
+              total <- total + gastos[i]
+      
+              // Identificar el mayor y menor gasto.
+              Si i = 1 Entonces
+                  mayor <- gastos[i]
+                  menor <- gastos[i]
+                  diaMayor <- i
+                  diaMenor <- i
+              Sino
+                  Si gastos[i] > mayor Entonces
+                      mayor <- gastos[i]
+                      diaMayor <- i
+                  FinSi
+                  Si gastos[i] < menor Entonces
+                      menor <- gastos[i]
+                      diaMenor <- i
+                  FinSi
+              FinSi
+          FinPara
+      
+          // Calcular el promedio semanal.
+          promedio <- total / 7
+          sobrePromedio <- 0
+      
+          // Contar los días que superaron el promedio.
+          Para i <- 1 Hasta 7 Hacer
+              Si gastos[i] > promedio Entonces
+                  sobrePromedio <- sobrePromedio + 1
+              FinSi
+          FinPara
+      
+          // Mostrar los resultados.
+          Escribir total, promedio
+          Escribir mayor, diaMayor
+          Escribir menor, diaMenor
+          Escribir sobrePromedio
+      
+          // Recomendar ahorro si el total supera 20 dólares.
+          Si total > 20 Entonces
+              Escribir "Se recomienda ahorrar"
+          FinSi
+  Fin
