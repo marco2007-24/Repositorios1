@@ -1,7 +1,7 @@
 //Ejercicio 85 CorregirNotas
 import java.util.Scanner;
 
-public class Ejercicio14 {
+public class  CorregirNotas {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
