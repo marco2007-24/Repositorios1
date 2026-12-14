@@ -1,6 +1,7 @@
+//Ejercicio 73 Gastos de Trasporte
 import java.util.Scanner;
 
-public class Ejercicio2 {
+public class GastosTrasporte {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
