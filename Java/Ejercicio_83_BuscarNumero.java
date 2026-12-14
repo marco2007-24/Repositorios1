@@ -1,7 +1,7 @@
 // Ejercicio 83 BuscarNumero
 import java.util.Scanner;
 
-public class Ejercicio12 {
+public class  BuscarNumero {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
