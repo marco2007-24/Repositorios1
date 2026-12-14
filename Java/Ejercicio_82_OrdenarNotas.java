@@ -1,7 +1,7 @@
 //Ejercicio 82 OrdenarNotas
 import java.util.Scanner;
 
-public class Ejercicio11 {
+public class OrdenarNotas {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
