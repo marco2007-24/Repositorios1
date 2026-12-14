@@ -1,10 +1,12 @@
 // Ejercicio 74 Inventario
 Algoritmo Inventario
   Inicio
-        // Declarar el arreglo y las variables.
-        Dimension stock[8]
-        total <- 0
-        bajo <- 0
+           // Definir variables y arreglo
+          Definir stock, total, promedio, mayor, menor Como Real
+          Definir i, bajos, posMayor, posMenor Como Entero
+          stock[8]
+          total <- 0
+          bajo <- 0
     
         // Ingresar y validar el stock de los productos.
         Para i <- 1 Hasta 8 Hacer
