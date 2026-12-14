@@ -1,7 +1,7 @@
 // Ejercicio 74 Inventario
 import java.util.Scanner;
 
-public class Ejercicio3 {
+public class Inventario {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
