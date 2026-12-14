@@ -1,4 +1,4 @@
-// Ejercicio 73 Inventario
+// Ejercicio 74 Inventario
 Algoritmo Inventario
   Inicio
         // Declarar el arreglo y las variables.
