@@ -1,8 +1,10 @@
 //Ejercicio 72 Calificaciones
 Algoritmo Calificaciones
   Inicio
-          // Declarar el arreglo y los contadores.
-          Dimension notas[12]
+           // Definir variables y arreglo
+          Definir notas, suma, promedio, mayor, menor Como Real
+          Definir aprobados, reprobados, posMayor, posMenor, i Como Entero
+          notas[12]
           suma <- 0
           aprobados <- 0
           reprobados <- 0
