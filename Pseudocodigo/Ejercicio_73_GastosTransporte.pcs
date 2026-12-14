@@ -1,8 +1,10 @@
 // Ejercicio 73 GastosTransporte
 Algoritmo GastosTransporte
   Inicio
-          // Declarar el arreglo y las variables.
-          Dimension gastos[7]
+           // Definir variables y arreglo
+          Definir gastos, total, promedio, mayor, menor Como Real
+          Definir i, posMayor, posMenor, dias Como Entero
+          gastos[7]
           total <- 0
       
           // Ingresar y validar los gastos de los siete días.
