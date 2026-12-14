@@ -1,7 +1,7 @@
 //Ejercicio 76 Recuperacion
 import java.util.Scanner;
 
-public class Ejercicio5 {
+public class  Recuperacion {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
