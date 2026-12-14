@@ -1,4 +1,4 @@
-Ejericio 80 Descuentos
+#Ejericio 80 Descuentos
 # Crear los arreglos de precios originales y finales.
 precios = []
 finales = []
