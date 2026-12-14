@@ -1,7 +1,7 @@
 // Ejercicio 80 Descuentos
 import java.util.Scanner;
 
-public class Ejercicio9 {
+public class  Descuentos {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
