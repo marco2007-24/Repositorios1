@@ -1,7 +1,7 @@
 // Ejercicio 79  Asistencia
 import java.util.Scanner;
 
-public class Ejercicio8 {
+public class  Asistencia {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
