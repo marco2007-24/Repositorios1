@@ -1,8 +1,10 @@
 // Ejercicion 85 CorregirNotas
 Algoritmo CorregirNotas
   Inicio
-          // Declarar el arreglo y las variables.
-          Dimension notas[10]
+          // Definir variables y arreglo
+          Definir notas, suma, promedio Como Real
+          Definir i, invalidas, correcciones Como Entero
+          notas[10]
           invalidas <- 0
           correcciones <- 0
       
