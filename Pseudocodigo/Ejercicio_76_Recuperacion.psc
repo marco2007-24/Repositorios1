@@ -1,8 +1,10 @@
 // Ejercicio 76 Recuperacion
 Algoritmo Recuperacion
   Inicio
-        // Declarar el arreglo y las variables.
-        Dimension notas[15]
+         // Definir variables y arreglo
+         Definir notas, suma, promedioInicial, promedioFinal, nuevaNota Como Real
+         Definir i, recuperacion, aprobados Como Entero
+        notas[15]
         suma <- 0
     
         // Ingresar y validar las quince notas.
