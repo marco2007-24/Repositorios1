@@ -1,9 +1,11 @@
 // Ejercicio 80 Descuentos
 Algoritmo Descuentos
   Inicio
-          // Declarar los arreglos y acumuladores.
-          Dimension precios[7]
-          Dimension finales[7]
+          // Definir variables y arreglos
+          Definir originales, finales, totalOriginal, totalFinal, ahorro Como Real
+          Definir i, descuentos Como Entero
+          precios[7]
+          finales[7]
           totalOriginal <- 0
           totalFinal <- 0
           descuentos <- 0
