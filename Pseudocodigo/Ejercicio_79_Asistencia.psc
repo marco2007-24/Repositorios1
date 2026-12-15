@@ -1,8 +1,10 @@
 // Ejercicio 79  Asistencia
 Algoritmo Asistencia
   Inicio
-        // Declarar el arreglo y los contadores.
-        Dimension asistencias[10]
+         // Definir variables y arreglo
+        Definir asistencias, suma, promedio, porcentaje Como Real
+        Definir i, perfectos, faltas, mayor, menor Como Entero
+        asistencias[10]
         suma <- 0
         perfectas <- 0
         faltas <- 0
