@@ -1,8 +1,11 @@
 // Ejercicio 84 PromedioMovil
 Algoritmo PromedioMovil
   Inicio
-          // Declarar el arreglo y las variables.
-          Dimension temperaturas[9]
+           // Definir variables y arreglos
+          Definir temperaturas, promedios, suma, promedioGeneral Como Real
+          Definir mayor, promedioMovil Como Real
+          Definir i, cantidad Como Entero
+          temperaturas[9]
           suma <- 0
           cantidadMayores <- 0
       
