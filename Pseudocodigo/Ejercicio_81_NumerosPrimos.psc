@@ -1,8 +1,10 @@
 //Ejercicio 81 NumerosPrimos
 Algoritmo NumerosPrimos
   Inicio
-          // Declarar el arreglo y las variables.
-          Dimension numeros[10]
+           // Definir variables y arreglo
+          Definir numeros, i, j, divisores, primos, suma Como Entero
+          Definir esPrimo Como Logico
+           numeros[10]
           cantidadPrimos <- 0
           sumaPrimos <- 0
       
