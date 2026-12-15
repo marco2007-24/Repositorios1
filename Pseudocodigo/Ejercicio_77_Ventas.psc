@@ -1,7 +1,9 @@
 // Ejercicio 77 Ventas
 Algoritmo Ventas
   Inicio
-        // Declarar el arreglo y las variables.
+         // Definir variables y arreglo
+        Definir ventas, total, promedio, mayor, menor, porcentaje Como Real
+        Definir i, posMayor, posMenor, diasMeta Como Entero
         ventas[6]
         total <- 0
         sobre100 <- 0
