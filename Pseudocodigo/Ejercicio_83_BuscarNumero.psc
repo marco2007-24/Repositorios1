@@ -1,8 +1,10 @@
 // Ejercicio 83 BuscarNumero
 Algoritmo BuscarNumero
   Inicio
-          // Declarar el arreglo y las variables.
-          Dimension numeros[12]
+           // Definir variables y arreglo
+          Definir numeros, buscado, cantidad, i Como Entero
+          Definir porcentaje Como Real
+           numeros[12]
           contador <- 0
       
           // Ingresar los doce números.
