@@ -1,8 +1,10 @@
 // Ejercicio 75 Temperatura
 Algoritmo Temperaturas
   Inicio
-        // Declarar el arreglo y el acumulador.
-        Dimension temperaturas[10]
+        // Definir variables y arreglo
+        Definir temperaturas, suma, promedio, mayor, menor Como Real
+        Definir i, posMayor, posMenor, dias Como Entero
+        temperaturas[10]
         suma <- 0
     
         // Ingresar las diez temperaturas.
