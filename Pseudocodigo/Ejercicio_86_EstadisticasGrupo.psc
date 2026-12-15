@@ -1,8 +1,11 @@
 // Ejercicio 86 EstadisticasGrupo
 Algoritmo EstadisticasGrupo
   Inicio
-          // Declarar el arreglo y los contadores.
-          Dimension notas[10]
+           // Definir variables y arreglo
+          Definir notas, suma, promedio, mayor, menor, rango Como Real
+          Definir porcentaje Como Real
+          Definir i, aprobados, reprobados Como Entero
+          notas[10]
           suma <- 0
           aprobados <- 0
           reprobados <- 0
