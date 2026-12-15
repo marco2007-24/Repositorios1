@@ -1,8 +1,10 @@
 //Ejercicio 78  Edades
 Algoritmo Edades
   Inicio
-          // Declarar el arreglo y los contadores.
-          Dimension edades[20]
+          // Definir variables y arreglo
+          Definir edades, suma, promedio Como Real
+          Definir i, menores, adultos, mayores, frecuencia, frecuenciaMax, moda Como Entero
+          edades[20]
           suma <- 0
           menores <- 0
           entre <- 0
