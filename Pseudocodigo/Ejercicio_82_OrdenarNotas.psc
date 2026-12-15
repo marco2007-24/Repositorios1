@@ -1,7 +1,9 @@
 // Ejercicio 82 OrdenarNotas
 Algoritmo OrdenarNotas
    Inicio
-          // Declarar el arreglo y las variables.
+           // Definir variables y arreglo
+          Definir notas, aux, mediana, diferencia Como Real
+          Definir i, j Como Entero
           notas[8]
       
           // Ingresar las ocho notas.
