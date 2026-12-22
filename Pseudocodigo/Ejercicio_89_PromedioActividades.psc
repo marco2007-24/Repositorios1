@@ -1,4 +1,4 @@
-Ejercicio 89 PromedioActividades
+//Ejercicio 89 PromedioActividades
 Algoritmo PromedioActividades
   Inicio
             // Declarar la matriz
