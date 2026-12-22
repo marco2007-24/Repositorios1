@@ -1,4 +1,4 @@
-Ejercicio 88  PromedioEstudianteMatrix
+//Ejercicio 88  PromedioEstudianteMatrix
 Algoritmo PromedioEstudianteMatrix
           Inicio
               // Declarar la matriz
