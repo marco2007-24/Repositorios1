@@ -1,6 +1,6 @@
 //Ejercicio 88  PromedioEstudianteMatrix
 Algoritmo PromedioEstudianteMatrix
-          Inicio
+  Inicio
               // Declarar la matriz
               Dimension aNotas[5][6] como real
           
@@ -66,4 +66,4 @@ Algoritmo PromedioEstudianteMatrix
               Mostrar "Promedio estudiante 4: ", prom4
               Mostrar "Promedio estudiante 5: ", prom5
               Mostrar "Promedio de la matriz: ", PM
-          Fin
+ Fin
