@@ -1,6 +1,6 @@
 //Ejercicio 87 Notas
 Algoritmo Notas
-        Inicio
+  Inicio
             // Declarar la matriz de notas
             Dimension aNotas[5][6] como real
             Definir i, j como entero
@@ -22,4 +22,4 @@ Algoritmo Notas
                     Mostrar aNotas[i][j]
                 FinPara
             FinPara
-        Fin
+  Fin
