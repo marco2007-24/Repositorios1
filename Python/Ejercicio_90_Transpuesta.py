@@ -1,3 +1,4 @@
+# Ejercicio 90 Transpuesta
 # Leer las dimensiones
 m = int(input("Ingrese filas: "))
 n = int(input("Ingrese columnas: "))
